@@ -703,8 +703,9 @@ value: 6
 }
 ```
 
-### Q)What if we have multiple slices?
+### Q) What if we have multiple slices?
 
+_A)_
 We can simply register additional reducers:
 
 ```javascript
